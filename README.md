@@ -1,1 +1,1 @@
-# wavelength.github.io
+# https://paavlamat.github.io/wavelength/
